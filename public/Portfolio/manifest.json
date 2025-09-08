@@ -40,6 +40,16 @@
         "images": 19,
         "folders": 0
       }
+    },
+    {
+      "name": "pkmn",
+      "displayName": "Pkmn",
+      "path": "/Portfolio/pkmn",
+      "cover": "/Portfolio/pkmn/pokebol-2898038_1280.webp",
+      "counts": {
+        "images": 1,
+        "folders": 0
+      }
     }
   ]
 }

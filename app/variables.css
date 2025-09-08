@@ -36,7 +36,7 @@
   --show-leaf-titles: 1;
 
    /* vertical distance from tile to meta row */
-  --meta-offset: 0.2rem;  
+  --meta-offset: 1rem;  
 
   /* continuous sizing knobs for meta text */
 --meta-min: 0.6rem;   /* small-screen floor */
@@ -65,7 +65,7 @@
   /* title tokens */
   --type-title-font: var(--font-sans);
   --type-title-scale: 1;          /* × --meta-size-current */
-  --type-title-weight: 200;
+  --type-title-weight: 100;
   --type-title-tracking: 0.1px;
   --type-title-transform: none;
   --type-title-color: var(--text);

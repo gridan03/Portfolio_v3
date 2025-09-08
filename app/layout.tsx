@@ -33,7 +33,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <header className="site-header">
           <div className="header-inner">
             <div className="brand">
-              <Link href="/portfolio">Brand Name</Link>
+              <Link href="/portfolio">Ghe Gig G</Link>
             </div>
             <nav className="main-nav">
               <Link href="/portfolio">Stills</Link>
