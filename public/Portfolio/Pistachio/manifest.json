@@ -1,0 +1,66 @@
+{
+  "kind": "stills-gallery",
+  "cover": "/Portfolio/Pistachio/kirmizi%20436.jpg",
+  "items": [
+    {
+      "src": "/Portfolio/Pistachio/kirmizi%20436.jpg"
+    },
+    {
+      "src": "/Portfolio/Pistachio/kirmizi%2043.jpg"
+    },
+    {
+      "src": "/Portfolio/Pistachio/kirmizi%2044.jpg"
+    },
+    {
+      "src": "/Portfolio/Pistachio/kirmizi%20424.jpg"
+    },
+    {
+      "src": "/Portfolio/Pistachio/kirmizi%20425.jpg"
+    },
+    {
+      "src": "/Portfolio/Pistachio/kirmizi%20426.jpg"
+    },
+    {
+      "src": "/Portfolio/Pistachio/kirmizi%20427.jpg"
+    },
+    {
+      "src": "/Portfolio/Pistachio/kirmizi%20428.jpg"
+    },
+    {
+      "src": "/Portfolio/Pistachio/kirmizi%20429.jpg"
+    },
+    {
+      "src": "/Portfolio/Pistachio/kirmizi%20430.jpg"
+    },
+    {
+      "src": "/Portfolio/Pistachio/kirmizi%20431.jpg"
+    },
+    {
+      "src": "/Portfolio/Pistachio/kirmizi%20432.jpg"
+    },
+    {
+      "src": "/Portfolio/Pistachio/kirmizi%20433.jpg"
+    },
+    {
+      "src": "/Portfolio/Pistachio/kirmizi%20434.jpg"
+    },
+    {
+      "src": "/Portfolio/Pistachio/kirmizi%20435.jpg"
+    },
+    {
+      "src": "/Portfolio/Pistachio/kirmizi%20437.jpg"
+    },
+    {
+      "src": "/Portfolio/Pistachio/kirmizi%20438.jpg"
+    },
+    {
+      "src": "/Portfolio/Pistachio/kirmizi%20439.jpg"
+    },
+    {
+      "src": "/Portfolio/Pistachio/kirmizi%20440.jpg"
+    }
+  ],
+  "maxColumns": 7,
+  "aspectRatio": "0",
+  "titleDisplay": 0
+}

@@ -1,0 +1,24 @@
+max_columns = 7   # overrides the maximum columns for this gallery (1–8)
+aspect_ratio = 0  # 0 = respect each image’s original aspect; or use 4/5, 1/1, 3/2, etc
+title_display = 0
+------------ Overrides above --------------
+kirmizi 436.jpg
+
+kirmizi 43.jpg
+kirmizi 44.jpg
+kirmizi 424.jpg
+kirmizi 425.jpg
+kirmizi 426.jpg
+kirmizi 427.jpg
+kirmizi 428.jpg
+kirmizi 429.jpg
+kirmizi 430.jpg
+kirmizi 431.jpg
+kirmizi 432.jpg
+kirmizi 433.jpg
+kirmizi 434.jpg
+kirmizi 435.jpg
+kirmizi 437.jpg
+kirmizi 438.jpg
+kirmizi 439.jpg
+kirmizi 440.jpg

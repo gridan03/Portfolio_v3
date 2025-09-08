@@ -1,0 +1,45 @@
+{
+  "kind": "portfolio-root",
+  "folders": [
+    {
+      "name": "AAAA_test",
+      "displayName": "AAAA Test",
+      "path": "/Portfolio/AAAA_test",
+      "cover": "/Portfolio/AAAA_test/Bose/ret-Bose-Wave-White-Studio-v2-08-FLT1.jpg",
+      "counts": {
+        "images": 0,
+        "folders": 3
+      }
+    },
+    {
+      "name": "ADP",
+      "displayName": "ADP",
+      "path": "/Portfolio/ADP",
+      "cover": "/Portfolio/ADP/ADP-Purfume-05-MAIN-sd.jpg",
+      "counts": {
+        "images": 3,
+        "folders": 0
+      }
+    },
+    {
+      "name": "Bat",
+      "displayName": "Bat",
+      "path": "/Portfolio/Bat",
+      "cover": "/Portfolio/Bat/Bat_0001.jpg",
+      "counts": {
+        "images": 5,
+        "folders": 0
+      }
+    },
+    {
+      "name": "Pistachio",
+      "displayName": "Pistachio",
+      "path": "/Portfolio/Pistachio",
+      "cover": "/Portfolio/Pistachio/kirmizi%20436.jpg",
+      "counts": {
+        "images": 19,
+        "folders": 0
+      }
+    }
+  ]
+}

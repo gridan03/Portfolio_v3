@@ -6,7 +6,7 @@
   /* -------- Sitewide layout -------- */
 
   /* Global desktop max columns when no per-folder override is provided (1–6 recommended) */
-  --grid-max-default: 5;
+  --grid-max-default: 7;
 
   /* Tile sizing guardrails (for future use / JS sizing paths) */
   --tile-min: 280px;   /* minimum comfortable tile width */
@@ -33,7 +33,7 @@
   --show-top-counts: 1;
   --show-sub-titles: 1;
   --show-sub-counts: 1;
-  --show-leaf-titles: 0;
+  --show-leaf-titles: 1;
 
    /* vertical distance from tile to meta row */
   --meta-offset: 0.2rem;  
