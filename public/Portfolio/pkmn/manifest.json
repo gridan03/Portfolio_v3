@@ -1,9 +1,21 @@
 {
   "kind": "stills-gallery",
-  "cover": "/Portfolio/pkmn/pokebol-2898038_1280.webp",
+  "cover": "/Portfolio/pkmn/geek-5216811_1280.webp",
   "items": [
     {
+      "src": "/Portfolio/pkmn/geek-5216811_1280.webp"
+    },
+    {
+      "src": "/Portfolio/pkmn/pokeball-5584675_1280.webp"
+    },
+    {
       "src": "/Portfolio/pkmn/pokebol-2898038_1280.webp"
+    },
+    {
+      "src": "/Portfolio/pkmn/pokemon-1574647_1280.webp"
+    },
+    {
+      "src": "/Portfolio/pkmn/shuckle.png"
     }
   ]
 }
